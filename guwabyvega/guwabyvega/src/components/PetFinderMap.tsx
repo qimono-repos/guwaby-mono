@@ -25,7 +25,7 @@ export const WAYPOINTS: LocationWaypoint[] = [
   },
   {
     id: 'loc-park',
-    name: 'Central Bark Park',
+    name: 'Alberdi Park',
     type: 'park',
     timeSpent: '45 mins stay',
     timestamp: '08:30 AM - 09:15 AM',

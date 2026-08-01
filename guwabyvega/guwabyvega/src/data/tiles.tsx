@@ -34,11 +34,11 @@ export const tiles: TileData[] = [
   },
   {
     id: 'loc-park',
-    label: 'Nearest\nPark',
+    label: 'Park',
     accessibilityLabel: 'Nearest Park Location',
     description: (
       <>
-        <Text style={descStyles.bold}>Central Bark Park</Text> — Visited 08:30
+        <Text style={descStyles.bold}>Central Alberdi Park</Text> — Visited 08:30
         AM. Total stay: 45 minutes.
       </>
     ),
@@ -48,7 +48,7 @@ export const tiles: TileData[] = [
   },
   {
     id: 'loc-vet',
-    label: 'Nearest\nVet',
+    label: 'Nearest\Veterinary',
     accessibilityLabel: 'Nearest Veterinary Clinic',
     description: (
       <>
