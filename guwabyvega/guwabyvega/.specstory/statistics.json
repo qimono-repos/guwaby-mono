@@ -1,5 +1,14 @@
 {
   "sessions": {
+    "2fdf7a3b-846a-4290-aa5f-064f1831f229": {
+      "user_message_count": 16,
+      "agent_message_count": 101,
+      "start_timestamp": "2026-07-30T04:43:00Z",
+      "end_timestamp": "2026-07-30T07:05:53Z",
+      "markdown_size_bytes": 197256,
+      "provider": "antigravity-cli",
+      "last_updated": "2026-08-01T05:32:24Z"
+    },
     "b8445174-7b10-45eb-a398-e5d855b7e752": {
       "user_message_count": 21,
       "agent_message_count": 19,
