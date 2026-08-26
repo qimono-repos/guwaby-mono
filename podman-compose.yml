@@ -1,0 +1,15 @@
+services:
+  quantum-api:
+    build:
+      context: ./services/quantum-api
+      containerfile: Containerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data/mock_pets.json:/app/data/mock_pets.json:ro
+      - ./data/predictor_weights.json:/app/data/predictor_weights.json
+    environment:
+      - QUANTUM_BACKEND=pennylane
+      - DEBUG=false
+      - LOG_LEVEL=info
+    restart: unless-stopped

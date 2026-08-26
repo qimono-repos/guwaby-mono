@@ -1,0 +1,12 @@
+*.iml
+*.swp
+.idea
+.DS_Store
+.tmp
+
+dist
+build
+node_modules
+CMakeUserPresets.json
+npm-debug.log
+bun-debug.log
