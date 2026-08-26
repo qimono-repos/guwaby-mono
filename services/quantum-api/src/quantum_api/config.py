@@ -28,7 +28,7 @@ class Settings:
     app_name: str = "GUWABY Quantum API"
     debug: bool = os.getenv("DEBUG", "false").lower() == "true"
     host: str = os.getenv("HOST", "0.0.0.0")
-    port: int = int(os.getenv("PORT", "8000"))
+    port: int = int(os.getenv("PORT", "8008"))
 
     quantum_backend: str = os.getenv("QUANTUM_BACKEND", "pennylane")
 

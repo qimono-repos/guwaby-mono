@@ -17,6 +17,8 @@ dependencies = [
     "dimod>=0.12",
     "dwave-neal>=0.6",
     "pydantic>=2.0",
+    "ipykernel>=7.3.0",
+    "ipywidgets>=8.1.9",
 ]
 
 [project.optional-dependencies]

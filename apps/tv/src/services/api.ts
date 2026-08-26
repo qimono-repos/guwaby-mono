@@ -5,8 +5,8 @@
  * and route optimization. Falls back to mock data when the API is unreachable.
  */
 
-const API_URL = 'http://192.168.1.100:8000/graphql'; // dev machine LAN IP
-const FALLBACK_URL = 'http://127.0.0.1:8000/graphql';
+const API_URL = 'http://192.168.1.100:8008/graphql'; // dev machine LAN IP
+const FALLBACK_URL = 'http://127.0.0.1:8008/graphql';
 
 interface GraphQLResponse<T> {
   data?: T;

@@ -4,7 +4,7 @@ services:
       context: ./services/quantum-api
       containerfile: Containerfile
     ports:
-      - "8000:8000"
+      - "8008:8008"
     volumes:
       - ./data/mock_pets.json:/app/data/mock_pets.json:ro
       - ./data/predictor_weights.json:/app/data/predictor_weights.json
