@@ -5,6 +5,13 @@ that combines a Vega OS TV frontend with a Python quantum ML backend.
 
 Human-oriented docs belong in sub-project READMEs. Agents start here.
 
+## Qimono (TM) rules
+
+This repository follows [FUNDAMENTO](https://github.com/qimono-repos/fundamento),
+the policies of Qimono (TM). Read its `AGENTS.md` first.
+If the human says "TS" or "troubleshooting", follow policy P10 at once.
+Project knowledge: [wiki/index.md](wiki/index.md).
+
 ## Project overview
 
 GUWABY (General Ultra Wide Band Yearly lifespan) is a pet tracking solution.
