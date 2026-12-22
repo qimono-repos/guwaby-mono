@@ -5,12 +5,20 @@ that combines a Vega OS TV frontend with a Python quantum ML backend.
 
 Human-oriented docs belong in sub-project READMEs. Agents start here.
 
+## The TROVU group
+
+This repository is the TROVU group monorepo ([Linear initiative](https://linear.app/qimono-workspace/initiative/trovu-fe6c37906ce7)).
+Members live in their own folders: `guwaby/` (guwaby).
+GitHub only runs workflows in the root `.github/workflows/`; a member's own
+`.github/` folder is inert. No submodules, no subtrees.
+
 ## Qimono (TM) rules
 
 This repository follows [FUNDAMENTO](https://github.com/qimono-repos/fundamento),
 the policies of Qimono (TM). Read its `AGENTS.md` first.
 If the human says "TS" or "troubleshooting", follow policy P10 at once.
 Project knowledge: [wiki/index.md](wiki/index.md).
+Work is tracked in Linear, team QIM, initiative TROVU (policy P13).
 
 ## Project overview
 
